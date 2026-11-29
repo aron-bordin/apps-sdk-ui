@@ -144,3 +144,16 @@ export function ReservationCard() {
 ## License
 
 [MIT](LICENSE) © OpenAI
+
+
+## Project Status
+
+![Version](https://img.shields.io/badge/version-v1.2.0-blue)
+![Java](https://img.shields.io/badge/Java-21-red)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.2-green)
+![Postgres](https://img.shields.io/badge/PostgreSQL-16-blue)
+![Redis](https://img.shields.io/badge/Redis-7.2-red)
+![Docker](https://img.shields.io/badge/Docker-ready-0db7ed)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-1.28-326ce5)
+
+[![HitCount](https://views.whatilearened.today/views/github/aron-bordin/apps-sdk-ui.svg)](https://github.com/aron-bordin/apps-sdk-ui)
